@@ -1,10 +1,7 @@
 import { createSlice, PayloadAction } from "@reduxjs/toolkit";
 
-interface Movie {
-  id: number;
-  title: string;
-  poster_path: string;
-}
+import type { Movie } from "@/components/movies";
+import type { Dispatch } from "@reduxjs/toolkit";
 
 interface SavedMoviesState {
   savedMovies: Movie[];
@@ -27,9 +24,10 @@ const savedMoviesSlice = createSlice({
         localStorage.setItem("savedMovies", JSON.stringify(state.savedMovies));
       }
     },
-    removeMovie: (state, action: PayloadAction<number>) => {
+    removeMovie: (state, action: PayloadAction<number | Pick<Movie, "id" | "tv">>) => {
+      const target = typeof action.payload === "number" ? {id: action.payload, tv:false} : action.payload;
       state.savedMovies = state.savedMovies.filter(
-        (movie) => movie.id !== action.payload
+        (movie) => movie.id !== target.id || !!movie.tv !== !!target.tv
       );
       if (typeof window !== "undefined") {
         localStorage.setItem("savedMovies", JSON.stringify(state.savedMovies));
@@ -38,7 +36,7 @@ const savedMoviesSlice = createSlice({
   },
 });
 
-export const loadSavedMovies = () => (dispatch: any) => {
+export const loadSavedMovies = () => (dispatch: Dispatch) => {
   if (typeof window !== "undefined") {
     const savedMovies = JSON.parse(localStorage.getItem("savedMovies") || "[]");
     dispatch(setSavedMovies(savedMovies));

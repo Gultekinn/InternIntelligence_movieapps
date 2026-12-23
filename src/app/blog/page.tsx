@@ -1,6 +1,8 @@
-"use client"; 
+"use client";
+import { useLanguage } from "@/components/Language"; 
 
 import React, { useState, useEffect } from "react";
+import { tmdb } from "@/components/movies";
 import Image from "next/image";
 
 
@@ -13,6 +15,7 @@ interface BlogPost {
 }
 
 const BlogPage = () => {
+  const { t, lang } = useLanguage();
   const [searchTerm, setSearchTerm] = useState("");
   const [blogPosts, setBlogPosts] = useState<BlogPost[]>([]); 
   const [loading, setLoading] = useState(true);
@@ -21,10 +24,7 @@ const BlogPage = () => {
     const fetchBlogPosts = async () => {
       try {
         setLoading(true);
-        const response = await fetch(
-          "https://api.themoviedb.org/3/discover/movie?api_key=e6199d4a2ef9eb0080b02488fa05e890"
-        );
-        const data = await response.json();
+        const data = await tmdb("discover/movie", new AbortController().signal);
         setBlogPosts(data.results); 
       } catch (error) {
       } finally {
@@ -48,17 +48,17 @@ const BlogPage = () => {
 
       <div className="relative z-10 text-center mb-8"> <br/>
         <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold uppercase mb-4">
-          Movie Creators&apos; Blog
+          {t("Movie Creators’ Blog")}
         </h1>
         <p className="text-lg sm:text-xl mt-2">
-          Behind the scenes, cinematic masterpieces, and everything in between.
+          {t("Behind the scenes, cinematic masterpieces, and everything in between.")}
         </p>
       </div>
 
       <div className="relative z-10 mb-6 text-center">
         <input
           type="text"
-          placeholder="Search for posts..."
+          placeholder={t("Search for posts...")}
           className="w-full sm:w-96 p-3 bg-gray-800 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-red-500"
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
@@ -66,7 +66,7 @@ const BlogPage = () => {
       </div>
 
       {/* Loading State */}
-      {loading && <p className="text-center text-gray-400">Loading...</p>}
+      {loading && <p className="text-center text-gray-400">{t("Loading...")}</p>}
 
       {/* Blog Posts */}
       <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
@@ -87,17 +87,17 @@ const BlogPage = () => {
                 {post.title}
               </h2>
               <p className="text-gray-400 text-sm mt-2">
-                {new Date(post.release_date).toLocaleDateString()}
+                {new Date(post.release_date).toLocaleDateString(lang)}
               </p>
               <p className="mt-2 text-gray-300">{post.overview}</p>
               <button className="mt-4 bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition duration-300 ease-in-out">
-                Read More
+                {t("Read More")}
               </button>
             </div>
           ))
         ) : (
           <div className="col-span-full text-center text-xl text-gray-400">
-            No blog posts found.
+            {t("No blog posts found.")}
           </div>
         )}
       </div>

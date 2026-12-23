@@ -1,0 +1,832 @@
+{
+  "Pause preview": ["Önizləməni dayandır","Önizlemeyi duraklat","Приостановить просмотр"],
+  "Play preview": ["Önizləməni başlat","Önizlemeyi başlat","Включить просмотр"],
+  "Mute": ["Səsi söndür","Sesi kapat","Выключить звук"],
+  "Unmute": ["Səsi aç","Sesi aç","Включить звук"],
+  "Top 10 this week": ["Həftənin ilk 10-luğu","Haftanın ilk 10’u","Топ-10 недели"],
+  "Search": ["Axtarış","Ara","Поиск"],
+  "Filters": ["Filtrlər","Filtreler","Фильтры"],
+  "Navigation": ["Naviqasiya","Gezinme","Навигация"],
+  "Close": ["Bağla","Kapat","Закрыть"],
+  "Apply": ["Tətbiq et","Uygula","Применить"],
+  "Language": [
+    "Dil",
+    "Dil",
+    "Язык"
+  ],
+  "Movies": [
+    "Filmlər",
+    "Filmler",
+    "Фильмы"
+  ],
+  "TV Series": [
+    "Seriallar",
+    "Diziler",
+    "Сериалы"
+  ],
+  "Watchlist": [
+    "Siyahım",
+    "Listem",
+    "Мой список"
+  ],
+  "Search TV series": [
+    "Serial axtar",
+    "Dizi ara",
+    "Поиск сериалов"
+  ],
+  "Search movies": [
+    "Film axtar",
+    "Film ara",
+    "Поиск фильмов"
+  ],
+  "Close search": [
+    "Axtarışı bağla",
+    "Aramayı kapat",
+    "Закрыть поиск"
+  ],
+  "Searching…": [
+    "Axtarılır…",
+    "Aranıyor…",
+    "Идёт поиск…"
+  ],
+  "No matches found": [
+    "Nəticə tapılmadı",
+    "Sonuç bulunamadı",
+    "Ничего не найдено"
+  ],
+  "Search unavailable": [
+    "Axtarış əlçatan deyil",
+    "Arama kullanılamıyor",
+    "Поиск недоступен"
+  ],
+  "View all results →": [
+    "Bütün nəticələr →",
+    "Tüm sonuçlar →",
+    "Все результаты →"
+  ],
+  "About": [
+    "Haqqımızda",
+    "Hakkımızda",
+    "О нас"
+  ],
+  "Blog": [
+    "Bloq",
+    "Blog",
+    "Блог"
+  ],
+  "Contact": [
+    "Əlaqə",
+    "İletişim",
+    "Контакты"
+  ],
+  "Featured TV series": [
+    "Seçilmiş seriallar",
+    "Öne çıkan diziler",
+    "Избранные сериалы"
+  ],
+  "Featured this week": [
+    "Həftənin seçimi",
+    "Haftanın seçimi",
+    "Выбор недели"
+  ],
+  "Play trailer": [
+    "Treyleri izlə",
+    "Fragmanı izle",
+    "Трейлер"
+  ],
+  "Saved": [
+    "Saxlanıldı",
+    "Kaydedildi",
+    "В списке"
+  ],
+  "Bookmark a movie or series to watch it later.": [
+    "Sonra izləmək üçün film və ya serial əlavə et.",
+    "Daha sonra izlemek için bir film veya dizi ekle.",
+    "Добавьте фильм или сериал, чтобы посмотреть позже."
+  ],
+  "What’s your mood?": [
+    "Əhvalın necədir?",
+    "Bugün nasıl hissediyorsun?",
+    "Какое у вас настроение?"
+  ],
+  "Mood": [
+    "Əhval",
+    "Ruh hali",
+    "Настроение"
+  ],
+  "Based on": [
+    "Janr",
+    "Tür",
+    "Жанр"
+  ],
+  "Make me laugh": [
+    "Gülmək istəyirəm",
+    "Güldür beni",
+    "Хочу смеяться"
+  ],
+  "Cozy night": [
+    "Sakit axşam",
+    "Sakin bir akşam",
+    "Уютный вечер"
+  ],
+  "Escape reality": [
+    "Xəyal dünyası",
+    "Hayal dünyası",
+    "Мир фантазий"
+  ],
+  "Solve a mystery": [
+    "Sirri aç",
+    "Gizemi çöz",
+    "Разгадать тайну"
+  ],
+  "Adrenaline": [
+    "Adrenalin",
+    "Adrenalin",
+    "Адреналин"
+  ],
+  "Dark stories": [
+    "Qaranlıq hekayələr",
+    "Karanlık öyküler",
+    "Мрачные истории"
+  ],
+  "Results for": [
+    "Axtarış nəticələri",
+    "Arama sonuçları",
+    "Результаты поиска"
+  ],
+  "Clear search": [
+    "Axtarışı təmizlə",
+    "Aramayı temizle",
+    "Очистить поиск"
+  ],
+  "Popular series": [
+    "Populyar seriallar",
+    "Popüler diziler",
+    "Популярные сериалы"
+  ],
+  "Popular movies": [
+    "Populyar filmlər",
+    "Popüler filmler",
+    "Популярные фильмы"
+  ],
+  "Trending TV series": [
+    "Trend seriallar",
+    "Trend diziler",
+    "Сериалы в тренде"
+  ],
+  "Trending this week": [
+    "Həftənin trendləri",
+    "Haftanın trendleri",
+    "В тренде на этой неделе"
+  ],
+  "Filter by genre": [
+    "Janra görə seç",
+    "Türe göre filtrele",
+    "Выбрать жанр"
+  ],
+  "All genres": [
+    "Bütün janrlar",
+    "Tüm türler",
+    "Все жанры"
+  ],
+  "First air year": [
+    "İlk yayım ili",
+    "İlk yayın yılı",
+    "Год премьеры"
+  ],
+  "Release year": [
+    "Buraxılış ili",
+    "Çıkış yılı",
+    "Год выпуска"
+  ],
+  "All years": [
+    "Bütün illər",
+    "Tüm yıllar",
+    "Все годы"
+  ],
+  "Minimum rating": [
+    "Minimum reytinq",
+    "En düşük puan",
+    "Минимальный рейтинг"
+  ],
+  "Any rating": [
+    "İstənilən bal",
+    "Tüm puanlar",
+    "Все оценки"
+  ],
+  "Reset": [
+    "Sıfırla",
+    "Sıfırla",
+    "Сбросить"
+  ],
+  "Finding titles…": [
+    "Axtarılır…",
+    "Aranıyor…",
+    "Идёт поиск…"
+  ],
+  "Couldn’t load titles.": [
+    "Yükləmək mümkün olmadı.",
+    "Yüklenemedi.",
+    "Не удалось загрузить."
+  ],
+  "Try again": [
+    "Yenidən cəhd et",
+    "Tekrar dene",
+    "Повторить"
+  ],
+  "No matches in this batch.": [
+    "Bu səhifədə uyğun nəticə yoxdur.",
+    "Bu sayfada eşleşme yok.",
+    "На этой странице нет совпадений."
+  ],
+  "No titles found. Try another title or change your filters.": [
+    "Nəticə tapılmadı. Adı və ya filtrləri dəyiş.",
+    "Sonuç yok. Başlığı veya filtreleri değiştir.",
+    "Ничего не найдено. Измените название или фильтры."
+  ],
+  "Load more": [
+    "Daha çox göstər",
+    "Daha fazla göster",
+    "Показать ещё"
+  ],
+  "Surprise Me": [
+    "Mənim üçün seç",
+    "Benim için seç",
+    "Удиви меня"
+  ],
+  "Your pick": [
+    "Sənin üçün",
+    "Senin için",
+    "Ваш выбор"
+  ],
+  "Movie": [
+    "Film",
+    "Film",
+    "Фильм"
+  ],
+  "TV series": [
+    "Serial",
+    "Dizi",
+    "Сериал"
+  ],
+  "View details": [
+    "Ətraflı",
+    "Ayrıntılar",
+    "Подробнее"
+  ],
+  "Pick another": [
+    "Başqasını seç",
+    "Başka seç",
+    "Другой вариант"
+  ],
+  "Choices": [
+    "Seçim sayı",
+    "Seçenek sayısı",
+    "Вариантов"
+  ],
+  "Close pick": [
+    "Bağla",
+    "Kapat",
+    "Закрыть"
+  ],
+  "Back to": [
+    "Geri",
+    "Geri",
+    "Назад"
+  ],
+  "Title unavailable": [
+    "Məlumat yoxdur",
+    "İçerik yok",
+    "Недоступно"
+  ],
+  "Loading title…": [
+    "Yüklənir…",
+    "Yükleniyor…",
+    "Загрузка…"
+  ],
+  "Created by": [
+    "Müəllif",
+    "Yaratıcı",
+    "Создатель"
+  ],
+  "Directed by": [
+    "Rejissor",
+    "Yönetmen",
+    "Режиссёр"
+  ],
+  "Cast": [
+    "Aktyorlar",
+    "Oyuncular",
+    "В ролях"
+  ],
+  "Videos": [
+    "Videolar",
+    "Videolar",
+    "Видео"
+  ],
+  "More like this": [
+    "Oxşar seçimlər",
+    "Benzer içerikler",
+    "Похожие"
+  ],
+  "Episodes": [
+    "Bölümlər",
+    "Bölümler",
+    "Серии"
+  ],
+  "Season": [
+    "Mövsüm",
+    "Sezon",
+    "Сезон"
+  ],
+  "Retry episodes": [
+    "Bölümləri yenidən yüklə",
+    "Bölümleri tekrar yükle",
+    "Загрузить серии ещё раз"
+  ],
+  "Loading episodes…": [
+    "Bölümlər yüklənir…",
+    "Bölümler yükleniyor…",
+    "Загрузка серий…"
+  ],
+  "No episodes available yet.": [
+    "Hələ bölüm yoxdur.",
+    "Henüz bölüm yok.",
+    "Серий пока нет."
+  ],
+  "Synopsis": [
+    "Qısa məzmun",
+    "Özet",
+    "Описание"
+  ],
+  "votes": [
+    "səs",
+    "oy",
+    "голосов"
+  ],
+  "seasons": [
+    "mövsüm",
+    "sezon",
+    "сезонов"
+  ],
+  "episodes": [
+    "bölüm",
+    "bölüm",
+    "серий"
+  ],
+  "min": [
+    "dəq",
+    "dk",
+    "мин"
+  ],
+  "h": [
+    "s",
+    "sa",
+    "ч"
+  ],
+  "EP": [
+    "Bölüm",
+    "Bölüm",
+    "Серия"
+  ],
+  "Close trailer": [
+    "Treyleri bağla",
+    "Fragmanı kapat",
+    "Закрыть трейлер"
+  ],
+  "Loading trailer…": [
+    "Treyler yüklənir…",
+    "Fragman yükleniyor…",
+    "Загрузка трейлера…"
+  ],
+  "Trailer unavailable": [
+    "Treyler yoxdur",
+    "Fragman yok",
+    "Трейлер недоступен"
+  ],
+  "Trailer": [
+    "Treyler",
+    "Fragman",
+    "Трейлер"
+  ],
+  "Previous title": [
+    "Əvvəlki",
+    "Önceki",
+    "Назад"
+  ],
+  "Next title": [
+    "Növbəti",
+    "Sonraki",
+    "Далее"
+  ],
+  "Loading titles": [
+    "Yüklənir",
+    "Yükleniyor",
+    "Загрузка"
+  ],
+  "Remove from watchlist": [
+    "Siyahıdan sil",
+    "Listeden çıkar",
+    "Убрать из списка"
+  ],
+  "Add to watchlist": [
+    "Siyahıya əlavə et",
+    "Listeye ekle",
+    "В список"
+  ],
+  "Ask Flixor": [
+    "Flixor-dan soruş",
+    "Flixor’a sor",
+    "Спросить Flixor"
+  ],
+  "AI Movie Assistant": [
+    "AI film köməkçisi",
+    "Yapay zekâ film asistanı",
+    "ИИ-помощник по кино"
+  ],
+  "Close assistant": [
+    "Köməkçini bağla",
+    "Asistanı kapat",
+    "Закрыть помощника"
+  ],
+  "Describe your ideal movie or series. Check the filters below.": [
+    "İstədiyin filmi və ya serialı təsvir et. Aşağıda seçilən filtrlərə bax.",
+    "İstediğin filmi veya diziyi anlat. Aşağıdaki filtrelere bak.",
+    "Опишите фильм или сериал. Проверьте выбранные фильтры ниже."
+  ],
+  "What would you like to watch?": [
+    "Nə izləmək istəyirsən?",
+    "Ne izlemek istersin?",
+    "Что хотите посмотреть?"
+  ],
+  "Find recommendations": [
+    "Tövsiyə tap",
+    "Öneri bul",
+    "Подобрать"
+  ],
+  "Try adding a genre, year, runtime or rating. For example: comedy, 2022, 7+.": [
+    "Janr, il, müddət və ya reytinq yaz. Məsələn, komediya, 2022, 7+.",
+    "Tür, yıl, süre veya puan ekle. Örneğin komedi, 2022, 7+.",
+    "Укажите жанр, год, длительность или рейтинг. Например, комедия, 2022, 7+."
+  ],
+  "Finding matches…": [
+    "Uyğun seçimlər axtarılır…",
+    "Öneriler aranıyor…",
+    "Подбираю варианты…"
+  ],
+  "No matches. Try removing a constraint or changing the year.": [
+    "Nəticə yoxdur. Filtri sil və ya ili dəyiş.",
+    "Sonuç yok. Bir filtreyi kaldır veya yılı değiştir.",
+    "Ничего не найдено. Уберите фильтр или измените год."
+  ],
+  "Couldn’t reach the catalog. Please try again.": [
+    "Kataloq açılmadı. Yenidən cəhd et.",
+    "Kataloğa erişilemedi. Tekrar dene.",
+    "Каталог недоступен. Повторите попытку."
+  ],
+  "Back to first picks": [
+    "İlk seçimlərə qayıt",
+    "İlk önerilere dön",
+    "К первым вариантам"
+  ],
+  "Show more picks": [
+    "Başqa tövsiyələr",
+    "Daha fazla öneri",
+    "Ещё варианты"
+  ],
+  "Local genre matching · TMDB recommendations · 30+ votes": [
+    "Yerli janr seçimi · TMDB · 30+ səs",
+    "Yerel tür eşleştirmesi · TMDB · 30+ oy",
+    "Локальный подбор по жанру · TMDB · 30+ голосов"
+  ],
+  "Thriller movie under 2 hours, no horror": [
+    "2 saatdan qısa triller filmi, qorxulu olmasın",
+    "2 saatten kısa gerilim filmi, korku olmasın",
+    "Фильм триллер до 2 часов без ужасов"
+  ],
+  "Mystery series rated 8+": [
+    "8+ reytinqli detektiv serial",
+    "8+ puanlı polisiye dizi",
+    "Детективный сериал с рейтингом 8+"
+  ],
+  "Funny family movies under 100 minutes": [
+    "100 dəqiqədən qısa ailə komediyası",
+    "100 dakikadan kısa aile komedisi",
+    "Семейная комедия до 100 минут"
+  ],
+  "Comedy": [
+    "Komediya",
+    "Komedi",
+    "Комедия"
+  ],
+  "Sci-fi": [
+    "Elmi fantastika",
+    "Bilim kurgu",
+    "Научная фантастика"
+  ],
+  "Mystery": [
+    "Detektiv",
+    "Gizem",
+    "Детектив"
+  ],
+  "Thriller": [
+    "Triller",
+    "Gerilim",
+    "Триллер"
+  ],
+  "Action": [
+    "Döyüş",
+    "Aksiyon",
+    "Боевик"
+  ],
+  "Romance": [
+    "Romantika",
+    "Romantik",
+    "Мелодрама"
+  ],
+  "Drama": [
+    "Dram",
+    "Dram",
+    "Драма"
+  ],
+  "Crime": [
+    "Kriminal",
+    "Suç",
+    "Криминал"
+  ],
+  "Horror": [
+    "Qorxu",
+    "Korku",
+    "Ужасы"
+  ],
+  "Family": [
+    "Ailə",
+    "Aile",
+    "Семейный"
+  ],
+  "Animation": [
+    "Animasiya",
+    "Animasyon",
+    "Мультфильм"
+  ],
+  "Documentary": [
+    "Sənədli",
+    "Belgesel",
+    "Документальный"
+  ],
+  "Fantasy": [
+    "Fantaziya",
+    "Fantastik",
+    "Фэнтези"
+  ],
+  "Adventure": [
+    "Macəra",
+    "Macera",
+    "Приключения"
+  ],
+  "Music": [
+    "Musiqi",
+    "Müzik",
+    "Музыка"
+  ],
+  "History": [
+    "Tarix",
+    "Tarih",
+    "История"
+  ],
+  "Science Fiction": [
+    "Elmi fantastika",
+    "Bilim kurgu",
+    "Фантастика"
+  ],
+  "TV Movie": [
+    "Televiziya filmi",
+    "TV filmi",
+    "Телефильм"
+  ],
+  "War": [
+    "Müharibə",
+    "Savaş",
+    "Военный"
+  ],
+  "Western": [
+    "Vestern",
+    "Vahşi Batı",
+    "Вестерн"
+  ],
+  "Action & Adventure": [
+    "Döyüş və macəra",
+    "Aksiyon ve macera",
+    "Боевик и приключения"
+  ],
+  "Sci-Fi & Fantasy": [
+    "Elmi fantastika və fantaziya",
+    "Bilim kurgu ve fantastik",
+    "Фантастика и фэнтези"
+  ],
+  "Kids": [
+    "Uşaqlar",
+    "Çocuk",
+    "Детский"
+  ],
+  "News": [
+    "Xəbərlər",
+    "Haber",
+    "Новости"
+  ],
+  "Reality": [
+    "Realiti şou",
+    "Reality şov",
+    "Реалити-шоу"
+  ],
+  "Soap": [
+    "Melodram",
+    "Pembe dizi",
+    "Мыльная опера"
+  ],
+  "Talk": [
+    "Tok-şou",
+    "Söyleşi",
+    "Ток-шоу"
+  ],
+  "War & Politics": [
+    "Müharibə və siyasət",
+    "Savaş ve politika",
+    "Война и политика"
+  ],
+  "No": [
+    "İstisna",
+    "Hariç",
+    "Без"
+  ],
+  "After": [
+    "Sonrakı illər",
+    "Sonrası",
+    "После"
+  ],
+  "Since": [
+    "Başlanğıc ili",
+    "Başlangıç yılı",
+    "Начиная с"
+  ],
+  "Episode": [
+    "Bölüm",
+    "Bölüm",
+    "Серия"
+  ],
+  "Contact Us": [
+    "Bizimlə əlaqə",
+    "Bize ulaşın",
+    "Связаться с нами"
+  ],
+  "Enter your name": [
+    "Adını yaz",
+    "Adını gir",
+    "Ваше имя"
+  ],
+  "Enter your email": [
+    "E-poçt ünvanını yaz",
+    "E-posta adresini gir",
+    "Ваш адрес почты"
+  ],
+  "Write your message here": [
+    "Mesajını yaz",
+    "Mesajını yaz",
+    "Ваше сообщение"
+  ],
+  "Send Message": [
+    "Mesaj göndər",
+    "Gönder",
+    "Отправить"
+  ],
+  "Search for posts...": [
+    "Yazı axtar…",
+    "Yazı ara…",
+    "Поиск записей…"
+  ],
+  "Loading...": [
+    "Yüklənir…",
+    "Yükleniyor…",
+    "Загрузка…"
+  ],
+  "About Us": [
+    "Haqqımızda",
+    "Hakkımızda",
+    "О нас"
+  ],
+  "Find Showtimes": [
+    "Seanslara bax",
+    "Seansları bul",
+    "Расписание сеансов"
+  ],
+  "All the Perks": [
+    "Üstünlüklər",
+    "Avantajlar",
+    "Преимущества"
+  ],
+  "Immersive Experience": [
+    "Kino atmosferi",
+    "Sinema deneyimi",
+    "Атмосфера кино"
+  ],
+  "Luxury Seating": [
+    "Rahat oturacaqlar",
+    "Konforlu koltuklar",
+    "Удобные кресла"
+  ],
+  "Gourmet Snacks": [
+    "Qəlyanaltılar",
+    "Atıştırmalıklar",
+    "Закуски"
+  ],
+  "Exclusive Rewards": [
+    "Xüsusi mükafatlar",
+    "Özel ödüller",
+    "Особые награды"
+  ],
+  "Our Story": [
+    "Hekayəmiz",
+    "Hikâyemiz",
+    "Наша история"
+  ],
+  "Why choose us?": [
+    "Niyə biz?",
+    "Neden biz?",
+    "Почему мы?"
+  ],
+  "See All Offers and Promotions": [
+    "Bütün təkliflər və endirimlər",
+    "Tüm teklif ve kampanyalar",
+    "Все предложения и акции"
+  ],
+  "Our theaters offer state-of-the-art sound and visuals for an unforgettable movie experience.": [
+    "Kinoteatrlarımızda yüksək keyfiyyətli səs və görüntüdən zövq alın.",
+    "Salonlarımızda kaliteli ses ve görüntünün keyfini çıkarın.",
+    "Наслаждайтесь качественным звуком и изображением в наших кинозалах."
+  ],
+  "Relax in our premium recliner seats designed for maximum comfort.": [
+    "Rahat kreslolarda dincəlin.",
+    "Konforlu koltuklarımızda rahatlayın.",
+    "Отдохните в удобных креслах."
+  ],
+  "Enjoy hand-crafted snacks and beverages delivered right to your seat.": [
+    "Qəlyanaltı və içkiləri oturduğunuz yerə gətiririk.",
+    "Atıştırmalık ve içecekleri koltuğunuza getiriyoruz.",
+    "Доставляем закуски и напитки к вашему месту."
+  ],
+  "Join our loyalty program to earn points and unlock special perks.": [
+    "Loyallıq proqramına qoşulun, xal və hədiyyələr qazanın.",
+    "Sadakat programımıza katılın, puan ve ödül kazanın.",
+    "Участвуйте в программе лояльности и получайте бонусы."
+  ],
+  "We feature cutting-edge technology for an immersive experience.": [
+    "Müasir kino texnologiyalarından istifadə edirik.",
+    "Modern sinema teknolojileri kullanıyoruz.",
+    "Мы используем современные кинотехнологии."
+  ],
+  "Our theaters are family-friendly with a warm, welcoming atmosphere.": [
+    "Kinoteatrlarımız ailələr üçün rahatdır.",
+    "Salonlarımız aileler için uygundur.",
+    "В наших залах уютно всей семье."
+  ],
+  "We support local filmmakers by showcasing their work alongside blockbusters.": [
+    "Yerli filmləri də nümayiş etdirərək rejissorları dəstəkləyirik.",
+    "Yerli yapımları da göstererek sinemacıları destekliyoruz.",
+    "Поддерживаем местных режиссёров, показывая их фильмы."
+  ],
+  "Established in 1995, our cinema has been a cornerstone of entertainment for movie lovers. From hosting premiere nights to community film festivals, we’ve brought the magic of cinema to life for decades. Our mission is to create unforgettable moments, one movie at a time.": [
+    "Kinoteatrımız 1995-ci ildən filmsevərləri bir araya gətirir. Premyeralar və festivallarla hər nümayişi yaddaqalan etməyə çalışırıq.",
+    "1995’ten beri sinemaseverleri buluşturuyoruz. Galalar ve festivallerle her gösterimi unutulmaz kılmayı amaçlıyoruz.",
+    "С 1995 года наш кинотеатр объединяет зрителей. Мы проводим премьеры и фестивали, чтобы каждый сеанс запомнился."
+  ],
+  "We'd love to hear from you! Fill out the form below to reach us.": [
+    "Bizə yazmaq üçün aşağıdakı formanı doldurun.",
+    "Bize ulaşmak için aşağıdaki formu doldurun.",
+    "Заполните форму для связи с нами."
+  ],
+  "Demo form. No message was sent.": [
+    "Sınaq formasıdır. Mesaj göndərilmədi.",
+    "Demo formu. Mesaj gönderilmedi.",
+    "Демонстрационная форма. Сообщение не отправлено."
+  ],
+  "Movie Creators’ Blog": [
+    "Kino bloqu",
+    "Sinema blogu",
+    "Блог о кино"
+  ],
+  "Behind the scenes, cinematic masterpieces, and everything in between.": [
+    "Kadrarxası hekayələr və kino inciləri.",
+    "Kamera arkası hikâyeler ve sinema başyapıtları.",
+    "Истории со съёмок и шедевры кино."
+  ],
+  "Read More": [
+    "Daha çox oxu",
+    "Devamını oku",
+    "Читать дальше"
+  ],
+  "No blog posts found.": [
+    "Yazı tapılmadı.",
+    "Yazı bulunamadı.",
+    "Записей не найдено."
+  ]
+}

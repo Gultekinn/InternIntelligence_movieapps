@@ -1,4 +1,5 @@
 "use client";
+import { useLanguage } from "@/components/Language";
 
 import React, { useState } from "react";
 import {
@@ -13,6 +14,7 @@ import {
 } from "lucide-react";
 
 const ContactPage = () => {
+  const { t } = useLanguage();
   const [isFormSubmitted, setIsFormSubmitted] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -30,10 +32,10 @@ const ContactPage = () => {
       {/* Content */}
       <div className="relative z-10 text-center"> <br/>
         <h1 className="text-4xl md:text-5xl font-bold uppercase mb-4"> 
-          Contact Us
+          {t("Contact Us")}
         </h1>
         <p className="text-sm md:text-lg mb-6">
-          We&apos;d love to hear from you! Fill out the form below to reach us.
+          {t("We'd love to hear from you! Fill out the form below to reach us.")}
         </p>
       </div>
 
@@ -44,7 +46,7 @@ const ContactPage = () => {
             <User size={20} className="text-gray-400 mr-3" />
             <input
               type="text"
-              placeholder="Enter your name"
+              placeholder={t("Enter your name")}
               className="w-full bg-transparent text-white outline-none text-sm md:text-base"
               required
             />
@@ -53,7 +55,7 @@ const ContactPage = () => {
             <Mail size={20} className="text-gray-400 mr-3" />
             <input
               type="email"
-              placeholder="Enter your email"
+              placeholder={t("Enter your email")}
               className="w-full bg-transparent text-white outline-none text-sm md:text-base"
               required
             />
@@ -61,7 +63,7 @@ const ContactPage = () => {
           <div className="mb-4 flex items-center bg-gray-800 p-3 rounded-lg">
             <MessageCircle size={20} className="text-gray-400 mr-3" />
             <textarea
-              placeholder="Write your message here"
+              placeholder={t("Write your message here")}
               className="w-full bg-transparent text-white outline-none h-24 text-sm md:text-base"
               required
             />
@@ -71,13 +73,13 @@ const ContactPage = () => {
               type="submit"
               className="bg-red-600 text-white py-2 px-6 md:py-3 md:px-8 rounded-full font-medium hover:bg-red-800 transition text-sm md:text-base"
             >
-              Send Message
+              {t("Send Message")}
             </button>
           </div>
         </form>
         {isFormSubmitted && (
           <p className="mt-6 text-green-500 text-center text-sm md:text-base">
-            Your message has been sent successfully!
+            {t("Demo form. No message was sent.")}
           </p>
         )}
       </div>
