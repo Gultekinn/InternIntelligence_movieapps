@@ -13,13 +13,13 @@ export interface Movie {
 }
 
 export async function tmdb(path: string, signal: AbortSignal, params: Record<string,string> = {}) {
-  const search = new URLSearchParams({api_key: "e6199d4a2ef9eb0080b02488fa05e890", ...params});
+  const search = new URLSearchParams(params);
   const lang = document.documentElement.lang;
   const locale = ({az:"az-AZ", tr:"tr-TR", ru:"ru-RU"} as Record<string,string>)[lang] || "en-US";
   async function request(language:string) {
     const query = new URLSearchParams(search);
     query.set("language",language);
-    const response = await fetch("https://api.themoviedb.org/3/" + path + "?" + query, {signal});
+    const response = await fetch("/api/tmdb/" + path + "?" + query, {signal});
     if (!response.ok) throw new Error("Movie request failed");
     return response.json();
   }

@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  devIndicators: { appIsrStatus: false, buildActivityPosition: "top-right" },
+  devIndicators: false,
   images: {
     domains: ['image.tmdb.org', 'img.youtube.com']
   },

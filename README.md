@@ -94,23 +94,9 @@ npm run lint
 
 ---
 
-## ⚠️ A note on the TMDB API key
+## TMDB configuration
 
-The current codebase calls the TMDB API with the key hardcoded directly in several files (`src/app/page.tsx`, `src/components/Navbar.tsx`, `src/components/Card.tsx`, `src/components/Product.tsx`, `src/components/SavedMovies.tsx`, `src/pages/movie/[id].tsx`, `src/app/blog/page.tsx`).
-
-Since this repo is public, it's strongly recommended to:
-
-1. Get your own key from [themoviedb.org](https://www.themoviedb.org/settings/api).
-2. Move it into an environment variable instead of hardcoding it:
-   ```bash
-   # .env.local
-   NEXT_PUBLIC_TMDB_API_KEY=your_api_key_here
-   ```
-3. Reference it in the code as `process.env.NEXT_PUBLIC_TMDB_API_KEY` and make sure `.env.local` stays out of version control (it's ignored by the default Next.js `.gitignore`).
-
-This avoids exposing a shared key publicly and follows standard practice for public repositories.
-
----
+Before starting the app, set TMDB_API_KEY in .env.local to your TMDB v3 API key. Set the same server-only variable in Netlify for runtime functions and redeploy. Never commit the key or use a NEXT_PUBLIC_ prefix. Revoke any previously published key.
 
 ## 📁 Project Structure
 

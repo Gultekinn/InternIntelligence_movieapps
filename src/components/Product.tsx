@@ -24,7 +24,7 @@ const Product = () => {
 
   useEffect(() => {
     axios
-      .get("https://api.themoviedb.org/3/discover/movie?api_key=e6199d4a2ef9eb0080b02488fa05e890")
+      .get("/api/tmdb/discover/movie")
       .then((response) => {
         setMovies(response.data.results);
       })
