@@ -100,7 +100,9 @@ body { background:#0a0a0d; color:#fafafa; font-family:"Segoe UI",Arial,sans-seri
 .catalog .filter-sheet select { width:100%; max-width:none; padding:12px; color:white; font-size:16px }
 body:has(dialog[open]) { overflow:hidden }
 @media(max-width:760px) {
-  body { padding-bottom:calc(72px + env(safe-area-inset-bottom)) }
+  /* Netlify injects its fixed badge after the page loads. Reserve room only when present. */
+  body:has(#nl-badge-frame) { --badge-space: 60px }
+  body { padding-bottom:calc(72px + env(safe-area-inset-bottom) + var(--badge-space, 0px)) }
   .topbar { padding:8px var(--pad); gap:8px; justify-content:flex-start }
   .topbar nav,.topbar .finder:not(.expanded),.desktop-ai,.catalog .filters { display:none }
   .topbar .brand { font-size:23px }
@@ -108,7 +110,7 @@ body:has(dialog[open]) { overflow:hidden }
   .topbar .language-menu { margin-left:auto }
   .mobile-only { display:inline-flex; align-items:center; justify-content:center }
   .ai-dot { border-radius:50%; background:#ff7568; color:#160a0a; width:38px; height:38px }
-  .mobile-dock { position:fixed; z-index:45; bottom:0; inset-inline:0; display:grid; grid-template-columns:repeat(4,1fr); padding:5px 0 calc(6px + env(safe-area-inset-bottom)); background:#101014f5; backdrop-filter:blur(20px); border-top:1px solid #ffffff1a; color:#acacb8 }
+  .mobile-dock { position:fixed; z-index:45; bottom:0; inset-inline:0; display:grid; grid-template-columns:repeat(4,1fr); padding:5px 0 calc(6px + env(safe-area-inset-bottom) + var(--badge-space, 0px)); background:#101014f5; backdrop-filter:blur(20px); border-top:1px solid #ffffff1a; color:#acacb8 }
   .mobile-dock>* { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; min-height:54px; font-size:clamp(10px,2.9vw,12px); font-weight:600 }
   .mobile-dock svg { width:21px; height:21px; stroke-width:1.8 }
   .topbar .finder.expanded { display:flex; order:4; width:100%; padding-block:10px }
