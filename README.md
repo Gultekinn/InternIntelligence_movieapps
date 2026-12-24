@@ -1,10 +1,10 @@
 # Flixor — Project Update 🎬
 
-**[Try the updated Flixor on Netlify](https://flixor-movies.netlify.app/)** · [Browse TV series](https://flixor-movies.netlify.app/tv) · [View the updated source](https://github.com/Gultekinn/InternIntelligence_movieapps/tree/feature/new-design)
+**[Try the updated Flixor on Netlify](https://flixor-movies.netlify.app/)** · [Browse TV series](https://flixor-movies.netlify.app/tv) · [View the updated source](https://github.com/Gultekinn/flixor/tree/feature/new-design)
 
 I first built Flixor a year ago during my internship at InternIntelligence. I designed the interface and implemented the original movie search, genre filters, trailers and favorites myself. A year later, I revisited the project with AI-assisted development to redesign the experience and expand it to TV series.
 
-[![Flixor — Find your next watch](https://raw.githubusercontent.com/Gultekinn/InternIntelligence_movieapps/feature/new-design/public/flixor-share.png)](https://flixor-movies.netlify.app/)
+[![Flixor — Find your next watch](https://raw.githubusercontent.com/Gultekinn/flixor/feature/new-design/public/flixor-share.png)](https://flixor-movies.netlify.app/)
 
 ## Screenshots
 
@@ -36,16 +36,16 @@ The interface supports **Azerbaijani, English, Turkish and Russian**. Each title
 
 | Version | Live demo | Source |
 | --- | --- | --- |
-| **Flixor v2.0.0** | [Netlify](https://flixor-movies.netlify.app/) | [v2.0.0](https://github.com/Gultekinn/InternIntelligence_movieapps/tree/v2.0.0) |
-| Original internship project | [Vercel](https://intern-intelligence-movieapps.vercel.app/) | [v1.0.0](https://github.com/Gultekinn/InternIntelligence_movieapps/tree/v1.0.0) |
+| **Flixor v2.0.0** | [Netlify](https://flixor-movies.netlify.app/) | [v2.0.0](https://github.com/Gultekinn/flixor/tree/v2.0.0) |
+| Original internship project | [Vercel](https://intern-intelligence-movieapps.vercel.app/) | [v1.0.0](https://github.com/Gultekinn/flixor/tree/v1.0.0) |
 
 ## Run the updated version locally
 
-The default branch still contains the original application. Clone the redesign branch to run the version deployed on Netlify.
+The default branch, `feature/new-design`, contains the version deployed on Netlify. The original internship project remains available on `main` and at the `v1.0.0` tag.
 
 ```bash
-git clone --branch feature/new-design https://github.com/Gultekinn/InternIntelligence_movieapps.git
-cd InternIntelligence_movieapps
+git clone https://github.com/Gultekinn/flixor.git
+cd flixor
 npm ci
 ```
 
