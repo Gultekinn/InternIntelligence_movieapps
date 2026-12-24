@@ -36,7 +36,7 @@ The interface supports **Azerbaijani, English, Turkish and Russian**. Each title
 
 | Version | Live demo | Source |
 | --- | --- | --- |
-| **Updated Flixor** | [Netlify](https://flixor-movies.netlify.app/) | [feature/new-design](https://github.com/Gultekinn/InternIntelligence_movieapps/tree/feature/new-design) |
+| **Flixor v2.0.0** | [Netlify](https://flixor-movies.netlify.app/) | [v2.0.0](https://github.com/Gultekinn/InternIntelligence_movieapps/tree/v2.0.0) |
 | Original internship project | [Vercel](https://intern-intelligence-movieapps.vercel.app/) | [v1.0.0](https://github.com/Gultekinn/InternIntelligence_movieapps/tree/v1.0.0) |
 
 ## Run the updated version locally
