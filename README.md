@@ -1,151 +1,52 @@
-# 🎬 Flixor
+# Flixor — Project Update 🎬
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-15.1.6-black?logo=next.js" alt="Next.js 15" />
-  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
-  <img src="https://img.shields.io/badge/TypeScript-blue?logo=typescript" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit-2.5-764ABC?logo=redux&logoColor=white" alt="Redux Toolkit" />
-</p>
+**[Try the updated Flixor on Netlify](https://flixor-movies.netlify.app/)** · [Browse TV series](https://flixor-movies.netlify.app/tv) · [View the updated source](https://github.com/Gultekinn/InternIntelligence_movieapps/tree/feature/new-design)
 
-<p align="center">
-  A movie browsing app built with <b>Next.js 15</b>, <b>TypeScript</b>, and <b>Tailwind CSS</b>, powered by the
-  <b>TMDB API</b>. Browse popular movies, filter by genre, search titles, watch trailers, and save your
-  favorites for later.
-</p>
+I first built Flixor a year ago during my internship at InternIntelligence. I designed the interface and implemented the original movie search, genre filters, trailers and favorites myself. A year later, I revisited the project with AI-assisted development to redesign the experience and expand it to TV series.
 
-<p align="center">
-  <a href="https://intern-intelligence-movieapps.vercel.app/"><b>🌐 Live Demo</b></a>
-</p>
+[![Flixor — Find your next watch](https://raw.githubusercontent.com/Gultekinn/InternIntelligence_movieapps/feature/new-design/public/flixor-share.png)](https://flixor-movies.netlify.app/)
 
----
+## What's new in this update?
 
-## 🚀 Features
+| Feature | Original version | Updated version |
+| --- | --- | --- |
+| Discovery | Popular movies | Movies and TV series, weekly Top 10, mood filters and Surprise Me |
+| Search | Movie titles and genres | Search within movies or series and filter by genre, year and rating |
+| Details | Movie summaries and trailers | Cast, recommendations, seasons and episodes |
+| Design | Movie grid and featured title | Burgundy and gold theme, cinematic previews and mobile bottom navigation |
+| Saved titles | Favorite movies | One watchlist for movies and shows, saved in your browser without an account |
 
-- 🏠 **Home Feed** — A featured movie hero section (with trailer playback) plus a grid of popular movies.
-- 🎭 **Genre Filtering** — Filter the popular movies list by genre, pulled live from TMDB.
-- 🔍 **Live Search** — Search for movies by title directly from the navbar.
-- 🎬 **Movie Detail Page** — Dedicated page per movie with overview, rating, runtime, genres, and YouTube trailers.
-- ❤️ **Saved Movies** — Save movies to a personal list, backed by Redux Toolkit and persisted in `localStorage`, so your list survives a page refresh.
-- 📝 **Blog Page** — A searchable list of movie-style blog posts sourced from TMDB data.
-- ℹ️ **About & Contact Pages** — Additional static/informational pages with a contact form.
-- 📱 **Responsive UI** — Built with Tailwind CSS, with animated UI touches via Framer Motion and Headless UI.
+**Ask Flixor** helps you choose what to watch. Try *“Comedy movies under 100 minutes”*. It uses local rules to turn your request into TMDB filters, so you don't need an AI API key.
 
----
+The interface supports **Azerbaijani, English, Turkish and Russian**. Each title also has its own link preview. Try [Interstellar](https://flixor-movies.netlify.app/movie/157336) or [Breaking Bad](https://flixor-movies.netlify.app/tv/1396).
 
-## 🛠️ Tech Stack
+## Compare the two versions
 
-| Category | Technology |
-|---|---|
-| Framework | [Next.js 15](https://nextjs.org/) (App Router + Pages Router for the movie detail route) |
-| UI Library | [React 19](https://react.dev/) |
-| Language | [TypeScript](https://www.typescriptlang.org/) |
-| Styling | [Tailwind CSS](https://tailwindcss.com/), `tailwind-scrollbar-hide` |
-| State Management | [Redux Toolkit](https://redux-toolkit.js.org/) + `react-redux` |
-| UI Components | [Headless UI](https://headlessui.com/), [Lucide React](https://lucide.dev/) icons |
-| Animation | [Framer Motion](https://www.framer.com/motion/) |
-| HTTP Client | [Axios](https://axios-http.com/) / native `fetch` |
-| Data Source | [The Movie Database (TMDB) API](https://www.themoviedb.org/documentation/api) |
-| Linting | ESLint (`eslint-config-next`) |
-| Deployment | [Vercel](https://vercel.com/) |
+| Version | Live demo | Source |
+| --- | --- | --- |
+| **Updated Flixor** | [Netlify](https://flixor-movies.netlify.app/) | [feature/new-design](https://github.com/Gultekinn/InternIntelligence_movieapps/tree/feature/new-design) |
+| Original internship project | [Vercel](https://intern-intelligence-movieapps.vercel.app/) | [v1.0.0](https://github.com/Gultekinn/InternIntelligence_movieapps/tree/v1.0.0) |
 
----
+## Run the updated version locally
 
-## 📦 Getting Started
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) 18.x or later
-- npm
-
-### Installation
+The default branch still contains the original application. Clone the redesign branch to run the version deployed on Netlify.
 
 ```bash
-# Clone the repository
-git clone https://github.com/Gultekinn/InternIntelligence_movieapps.git
-
-# Navigate into the project directory
+git clone --branch feature/new-design https://github.com/Gultekinn/InternIntelligence_movieapps.git
 cd InternIntelligence_movieapps
-
-# Install dependencies
-npm install
+npm ci
 ```
 
-### Running Locally
+Create a `.env.local` file in the project root with your [TMDB API key](https://www.themoviedb.org/settings/api).
 
-```bash
-npm run dev
+```dotenv
+TMDB_API_KEY=your_tmdb_v3_api_key
 ```
 
-The app uses Turbopack in dev mode. Open [http://localhost:3000](http://localhost:3000) to see it running.
+Run `npm run dev` and open [localhost:3000](http://localhost:3000). For a production build, run `npm run build` followed by `npm start`.
 
-### Build for Production
+The updated app uses **Next.js 15 App Router, React 19, TypeScript, Tailwind CSS and Redux Toolkit**. Its server routes handle TMDB requests. Keep the key out of Git and use the same server-only variable in Netlify. Never prefix it with `NEXT_PUBLIC_`.
 
-```bash
-npm run build
-npm run start
-```
+## Credits
 
-### Lint
-
-```bash
-npm run lint
-```
-
----
-
-## TMDB configuration
-
-Before starting the app, set TMDB_API_KEY in .env.local to your TMDB v3 API key. Set the same server-only variable in Netlify for runtime functions and redeploy. Never commit the key or use a NEXT_PUBLIC_ prefix. Revoke any previously published key.
-
-## 📁 Project Structure
-
-```
-InternIntelligence_movieapps/
-├── public/                       # Static assets (SVG icons, etc.)
-├── src/
-│   ├── app/                      # App Router pages
-│   │   ├── page.tsx              # Home page (featured movie, popular movies, genres)
-│   │   ├── layout.tsx            # Root layout (Navbar, Footer, Redux Provider)
-│   │   ├── about/page.tsx        # About page
-│   │   ├── blog/page.tsx         # Blog page
-│   │   └── contact/page.tsx      # Contact page
-│   ├── pages/
-│   │   ├── movie/[id].tsx        # Movie detail page (Pages Router)
-│   │   └── api/hello.ts          # Example API route
-│   ├── components/
-│   │   ├── Navbar.tsx            # Top nav with live search
-│   │   ├── Footer.tsx            # Footer
-│   │   ├── Card.tsx              # Movie card component
-│   │   ├── Product.tsx           # Movie listing/section component
-│   │   └── SavedMovies.tsx       # Saved-movies grid with trailer modal
-│   ├── redux/
-│   │   ├── store.ts              # Redux store configuration
-│   │   ├── Providers.tsx         # Redux Provider wrapper
-│   │   └── savedMoviesSlice.ts   # Saved movies slice (add/remove, localStorage sync)
-│   └── styles/                   # Module CSS files
-├── tailwind.config.ts
-├── next.config.ts
-└── tsconfig.json
-```
-
----
-
-## 📚 Learn More
-
-- [Next.js Documentation](https://nextjs.org/docs)
-- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
-- [TypeScript Documentation](https://www.typescriptlang.org/docs)
-- [TMDB API Documentation](https://developer.themoviedb.org/docs)
-
----
-
-## 🌐 Live Demo
-
-👉 **[intern-intelligence-movieapps.vercel.app](https://intern-intelligence-movieapps.vercel.app/)**
-
----
-
-
----
-
+Movie and TV data and images come from [TMDB](https://www.themoviedb.org/). This product uses the TMDB API but is not endorsed or certified by TMDB.
