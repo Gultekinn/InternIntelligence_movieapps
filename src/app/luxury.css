@@ -145,3 +145,7 @@ body { background:radial-gradient(ellipse at 45% 25%,#430b19,transparent 68%),#1
  .cinema-dialog header { padding:4px 12px }
  .cinema-dialog .eyebrow { display:none }
 }
+
+body:has(#nl-badge-frame) .desktop-ai {
+  bottom: calc(72px + env(safe-area-inset-bottom));
+}

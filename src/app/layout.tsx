@@ -22,3 +22,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         </html>
     );
 }
+import { origin } from "./seo";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(origin),
+  applicationName: "Flixor",
+};
