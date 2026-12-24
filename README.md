@@ -6,6 +6,18 @@ I first built Flixor a year ago during my internship at InternIntelligence. I de
 
 [![Flixor — Find your next watch](https://raw.githubusercontent.com/Gultekinn/InternIntelligence_movieapps/feature/new-design/public/flixor-share.png)](https://flixor-movies.netlify.app/)
 
+## Screenshots
+
+### Desktop
+
+[![Flixor on desktop with a featured movie, mood filters and the weekly Top 10](docs/screenshots/desktop.jpg)](https://flixor-movies.netlify.app/)
+
+### Mobile
+
+| TV series | Series details | Ask Flixor |
+| :---: | :---: | :---: |
+| ![Featured series and mobile navigation](docs/screenshots/tv.jpg) | ![Eshref Tek overview, rating and trailer controls](docs/screenshots/details.jpg) | ![Mystery series recommendations rated 8 or higher](docs/screenshots/assistant.jpg) |
+
 ## What's new in this update?
 
 | Feature | Original version | Updated version |
